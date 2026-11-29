@@ -3,7 +3,7 @@ import { waLink } from "@/lib/whatsapp";
 
 const ITEMS = [
   { title: "Welcome bonus", value: "10% extra", note: "on your first deposit" },
-  { title: "Every deposit", value: "3% bonus", note: "credited instantly" },
+  { title: "Every deposit", value: "5% bonus", note: "credited instantly" },
   { title: "Refer a friend", value: "₹500 cash", note: "after their first play" },
   { title: "10 min payouts", value: "withdraw fast", note: "UPI · Paytm · Bank" },
 ];
