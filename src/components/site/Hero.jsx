@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, MessageCircle, ShieldCheck, Zap } from "lucide-react";
+import { ArrowUpRight, Globe, Headphones, MessageCircle, ShieldCheck, Zap } from "lucide-react";
 import HeroSlideshow from "@/components/site/HeroSlideshow";
-import { waLink } from "@/lib/whatsapp";
+import { supportLink, waLink } from "@/lib/whatsapp";
 
 const STATS = [
   { value: "₹300", label: "Min deposit" },
-  { value: "10 min", label: "Withdrawal" },
+  { value: "₹500", label: "Min withdrawal" },
+  { value: "10 min", label: "Payout time" },
   { value: "24/7", label: "WhatsApp support" },
 ];
 
@@ -70,25 +71,53 @@ export default function Hero() {
             initial="hidden"
             animate="show"
             variants={rise}
-            className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
+            className="mt-9 flex flex-col gap-3"
           >
-            <a
-              href={waLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-full brand-gradient px-7 py-4 text-sm font-extrabold uppercase tracking-[0.12em] text-ink shadow-brand transition-transform duration-300 ease-silk hover:-translate-y-0.5 active:translate-y-0"
-            >
-              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-700 ease-silk group-hover:translate-x-full" />
-              <MessageCircle className="h-[18px] w-[18px]" strokeWidth={2.6} />
-              Get ID on WhatsApp
-            </a>
-            <a
-              href="#arenas"
-              className="group inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card/40 px-7 py-4 text-sm font-bold uppercase tracking-[0.12em] text-foreground/85 backdrop-blur transition-all duration-300 hover:border-brand/60 hover:text-brand"
-            >
-              Explore arenas
-              <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </a>
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+              <a
+                href="https://www.dhuranderexch.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full brand-gradient px-4 py-3.5 text-[13px] font-extrabold uppercase tracking-[0.1em] text-ink shadow-brand transition-transform duration-300 ease-silk hover:-translate-y-0.5 hover:scale-[1.03] active:translate-y-0 active:scale-100"
+              >
+                <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-700 ease-silk group-hover:translate-x-full" />
+                <Globe
+                  className="h-[17px] w-[17px] shrink-0 transition-transform duration-500 ease-silk group-hover:rotate-[18deg]"
+                  strokeWidth={2.4}
+                />
+                Get ID on AUTOSite
+              </a>
+              <a
+                href={waLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full brand-gradient px-4 py-3.5 text-[13px] font-extrabold uppercase tracking-[0.1em] text-ink shadow-brand transition-transform duration-300 ease-silk hover:-translate-y-0.5 hover:scale-[1.03] active:translate-y-0 active:scale-100"
+              >
+                <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-700 ease-silk group-hover:translate-x-full" />
+                <MessageCircle className="h-[17px] w-[17px] shrink-0" strokeWidth={2.6} />
+                Get ID on WhatsApp
+              </a>
+              <a
+                href={supportLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full brand-gradient px-4 py-3.5 text-[13px] font-extrabold uppercase tracking-[0.1em] text-ink shadow-brand transition-transform duration-300 ease-silk hover:-translate-y-0.5 hover:scale-[1.03] active:translate-y-0 active:scale-100"
+              >
+                <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-700 ease-silk group-hover:translate-x-full" />
+                <Headphones
+                  className="h-[17px] w-[17px] shrink-0 transition-transform duration-500 ease-silk group-hover:-rotate-12"
+                  strokeWidth={2.4}
+                />
+                Customer support
+              </a>
+              <a
+                href="#arenas"
+                className="group inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card/40 px-4 py-3.5 text-[13px] font-bold uppercase tracking-[0.1em] text-foreground/85 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/60 hover:text-brand"
+              >
+                Explore arenas
+                <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
+            </div>
           </motion.div>
 
           <motion.div
@@ -96,7 +125,7 @@ export default function Hero() {
             initial="hidden"
             animate="show"
             variants={rise}
-            className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-border pt-6"
+            className="mt-10 grid max-w-lg grid-cols-2 gap-x-4 gap-y-5 border-t border-border pt-6 sm:grid-cols-4"
           >
             {STATS.map((stat) => (
               <div key={stat.label}>
