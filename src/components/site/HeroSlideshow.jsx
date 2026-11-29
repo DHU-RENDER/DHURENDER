@@ -26,6 +26,27 @@ const SLIDES = [
     title: "Payouts in 10 minutes",
     meta: "UPI · Paytm · Bank transfer",
   },
+  {
+    image:
+      "https://media.base44.com/images/public/6ae9f8379f7c47e28faab415/924c58253_generated_image.png",
+    kicker: "Sports book",
+    title: "Football & tennis",
+    meta: "EPL · UCL · Grand Slam",
+  },
+  {
+    image:
+      "https://media.base44.com/images/public/6ae9f8379f7c47e28faab415/29170b186_generated_image.png",
+    kicker: "5% on every deposit",
+    title: "Deposit bonus",
+    meta: "Auto-credited · Min ₹300",
+  },
+  {
+    image:
+      "https://media.base44.com/images/public/6ae9f8379f7c47e28faab415/711d56a86_generated_image.png",
+    kicker: "Real people, always",
+    title: "24/7 support",
+    meta: "WhatsApp · Telegram · Instagram",
+  },
 ];
 
 export default function HeroSlideshow() {
