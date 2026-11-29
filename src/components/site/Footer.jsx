@@ -55,7 +55,7 @@ const SOCIALS = [
   },
   {
     label: "Facebook",
-    href: "https://www.facebook.com/dhuranderexch",
+    href: "https://www.facebook.com/share/1FAskA9jbF/",
     Icon: Facebook,
   },
 ];
