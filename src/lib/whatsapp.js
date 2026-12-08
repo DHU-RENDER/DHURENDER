@@ -1,5 +1,5 @@
 export const WHATSAPP_NUMBER = "919211894191";
-export const SUPPORT_WHATSAPP_NUMBER = "917023552497";
+export const SUPPORT_WHATSAPP_NUMBER = "917023552475";
 
 const DEFAULT_MESSAGE =
   "Hi DHURANDER! I want to create my gaming ID. Please share the next steps.";
